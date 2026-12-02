@@ -28,7 +28,7 @@ Python 3.11+, numpy, FastEmbed (ONNX on CPU, no PyTorch), pytest, ruff. Charts a
 - `data/selfmade/`: committed docs, licenses and manifest. `data/scifact/`: downloaded, not committed.
 - `results/`: `results.jsonl` (default grid), `tiny.jsonl`.
 - `docs/`: site, guide, study kit, build prompt, human steps.
-- `scripts/`: fetch data, link check, social preview, secret scan.
+- `scripts/`: fetch data, link check, social preview. Secret scan runs in CI with gitleaks.
 
 ## Rules
 - Tests run offline. `tests/conftest.py` blocks non-local sockets.
@@ -41,3 +41,9 @@ superpowers test-driven-development, systematic-debugging, verification-before-c
 
 ## Do not read
 `.venv/`, `.cache/`, `data/scifact/`, `data/selfmade/raw/` (large inputs), `logs/`.
+
+## Current state (2026-12-02)
+Maintain. Finished portfolio piece. CI green on `main`. RUNBOOK.md covers operations.
+
+## Next work
+Rerun the default grid on the owner's machine. Build the answer-quality stretch only if a free key exists.

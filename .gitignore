@@ -13,3 +13,9 @@ graphify-out/
 data/scifact/
 models/
 results/*.state.jsonl
+.env.*
+!.env.example
+node_modules/
+settings.local.json
+*.pem
+*.key

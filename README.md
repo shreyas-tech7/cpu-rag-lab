@@ -115,6 +115,26 @@ taskset -c 0-3 .venv/bin/cpu-rag-lab run --config configs/default.json --results
 
 The status line shows how long the default grid took on a 4-core VM. If it stops, run the same command again and it resumes. Open `docs/index.html` straight from disk to browse every run.
 
+### Environment variables
+
+Names only. No key is needed. Copy `.env.example` to `.env` if you want to set one.
+
+- `CPU_RAG_LAB_CACHE`: folder for downloaded models. The default is `.cache/` in the repo.
+
+### Deploy
+
+There is nothing to deploy. cpu-rag-lab is a command line tool and a set of results. `docs/index.html` opens straight from disk. GitHub Actions runs CI on every push and pull request. The Default grid workflow runs only by hand. See [RUNBOOK.md](RUNBOOK.md).
+
+### Folder map
+
+- `src/cpu_rag_lab/`: the package. `cli.py` is the entry point.
+- `tests/`: the offline test suite.
+- `configs/`: grid configs. `models.json` pins the models.
+- `data/selfmade/`: committed docs, licenses and manifest.
+- `results/`: grid output behind the tables above.
+- `docs/`: generated site, decision guide, study kit and build notes.
+- `scripts/`: data fetch, link check and social preview.
+
 ## Limits
 
 - **Proxy queries.** Queries for the self-made corpus are section headings, and the section under each heading is the right answer. Headings are short and use the same words as the docs, which favors BM25. They show which settings find a named section. They do not show how a real user's question would fare.

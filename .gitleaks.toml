@@ -1,8 +1,9 @@
 # Extend the default rules. One allowlisted file: the FastAPI JWT tutorial holds a public
 # example token from the FastAPI docs (jwt.io sample). It is not a secret.
+# This uses the single [allowlist] table, because gitleaks before 8.25 ignores [[allowlists]].
 [extend]
 useDefault = true
 
-[[allowlists]]
-description = "Public sample JWT in the FastAPI docs tutorial"
+[allowlist]
+description = "Public sample JWT in the FastAPI docs tutorial under data/selfmade/raw/"
 paths = ['''data/selfmade/raw/fastapi/en/docs/tutorial/security/oauth2-jwt\.md''']
